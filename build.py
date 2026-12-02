@@ -7,6 +7,7 @@ root = Path(__file__).resolve().parent
 dist = root / "dist"
 (dist / "assets").mkdir(parents=True, exist_ok=True)
 shutil.copy2(root / "index.html", dist / "index.html")
+shutil.copy2(root / "assets" / "logo-oficial.webp", dist / "assets" / "logo-oficial.webp")
 
 src = root / "assets" / "dra-tatiane-sobre.webp"
 with Image.open(src) as source:
