@@ -7,6 +7,8 @@ root = Path(__file__).resolve().parent
 dist = root / "dist"
 (dist / "assets").mkdir(parents=True, exist_ok=True)
 shutil.copy2(root / "index.html", dist / "index.html")
+(dist / "bio").mkdir(parents=True, exist_ok=True)
+shutil.copy2(root / "bio" / "index.html", dist / "bio" / "index.html")
 shutil.copy2(root / "assets" / "logo-oficial.webp", dist / "assets" / "logo-oficial.webp")
 shutil.copy2(root / "assets" / "consultorio-tatiane.webp", dist / "assets" / "consultorio-tatiane.webp")
 shutil.copy2(root / "assets" / "atendimento-tatiane.webp", dist / "assets" / "atendimento-tatiane.webp")
